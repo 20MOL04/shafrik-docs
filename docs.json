@@ -1,53 +1,70 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "Shafrik Documentation",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#635BFF",
+    "light": "#817BFF",
+    "dark": "#4B43E0"
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
       {
-        "group": "Getting Started",
+        "group": "🚀 Prise en main",
         "pages": [
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "🌐 Nom de domaine",
+        "pages": [
+          "domaine/sous-domaine",
+          "domaine/domaine-personnalise"
+        ]
+      },
+      {
+        "group": "📋 Formulaire & Checkout COD",
+        "pages": [
+          "formulaire/config-formulaire",
+          "formulaire/boutons-urgences"
+        ]
+      },
+      {
+        "group": "💬 WhatsApp & Closer IA",
+        "pages": [
+          "whatsapp/connexion-bridge",
+          "whatsapp/relances-automatiques"
+        ]
+      },
+      {
+        "group": "📊 Pixels & Intégrations",
+        "pages": [
+          "tracking/pixels-meta-tiktok",
+          "tracking/google-sheets"
+        ]
+      },
+      {
+        "group": "👥 Équipe & Compte",
+        "pages": [
+          "equipe/collaborateurs",
+          "equipe/facturation-credits"
+        ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    ]
   },
   "navbar": {
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:support@shafrik.com"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Accéder au Dashboard",
+      "href": "https://shafrik.com/dashboard"
     }
   },
   "contextual": {
@@ -57,16 +74,13 @@
       "chatgpt",
       "claude",
       "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "cursor"
     ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/shafrik",
+      "linkedin": "https://linkedin.com/company/shafrik"
     }
   }
 }
