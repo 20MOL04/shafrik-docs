@@ -7,7 +7,11 @@
     "light": "#817BFF",
     "dark": "#4B43E0"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/favicon.png",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
   "navigation": {
     "pages": [
       {
@@ -32,6 +36,12 @@
         ]
       },
       {
+        "group": "🔔 Notifications & Alerteurs",
+        "pages": [
+          "notifications/email-telegram"
+        ]
+      },
+      {
         "group": "💬 WhatsApp & Closer IA",
         "pages": [
           "whatsapp/connexion-bridge",
@@ -43,6 +53,12 @@
         "pages": [
           "tracking/pixels-meta-tiktok",
           "tracking/google-sheets"
+        ]
+      },
+      {
+        "group": "🌍 Langues & Internationalisation",
+        "pages": [
+          "langues/boutique-et-checkout"
         ]
       },
       {
