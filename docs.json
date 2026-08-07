@@ -15,54 +15,70 @@
   "navigation": {
     "pages": [
       {
-        "group": "🚀 Prise en main",
+        "group": "Prise en main & Formation",
         "pages": [
           "index",
-          "quickstart"
+          "quickstart",
+          "formation/introduction-cod",
+          "formation/guide-debutant-pas-a-pas"
         ]
       },
       {
-        "group": "🌐 Nom de domaine",
+        "group": "Suite Molia IA",
+        "pages": [
+          "molia-ia/generateur-produits",
+          "molia-ia/coach-compagnon",
+          "molia-ia/closer-whatsapp"
+        ]
+      },
+      {
+        "group": "Nom de domaine",
         "pages": [
           "domaine/sous-domaine",
           "domaine/domaine-personnalise"
         ]
       },
       {
-        "group": "📋 Formulaire & Checkout COD",
+        "group": "Formulaire & Checkout COD",
         "pages": [
           "formulaire/config-formulaire",
           "formulaire/boutons-urgences"
         ]
       },
       {
-        "group": "🔔 Notifications & Alerteurs",
+        "group": "Gestion des Commandes & Clients",
+        "pages": [
+          "commandes/gestion-et-statuts"
+        ]
+      },
+      {
+        "group": "Notifications & Alerteurs",
         "pages": [
           "notifications/email-telegram"
         ]
       },
       {
-        "group": "💬 WhatsApp & Closer IA",
+        "group": "WhatsApp & Relances",
         "pages": [
           "whatsapp/connexion-bridge",
           "whatsapp/relances-automatiques"
         ]
       },
       {
-        "group": "📊 Pixels & Intégrations",
+        "group": "Pixels & Intégrations",
         "pages": [
           "tracking/pixels-meta-tiktok",
           "tracking/google-sheets"
         ]
       },
       {
-        "group": "🌍 Langues & Internationalisation",
+        "group": "Langues & Internationalisation",
         "pages": [
           "langues/boutique-et-checkout"
         ]
       },
       {
-        "group": "👥 Équipe & Compte",
+        "group": "Équipe & Facturation",
         "pages": [
           "equipe/collaborateurs",
           "equipe/facturation-credits"
