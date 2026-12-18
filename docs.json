@@ -74,7 +74,8 @@
           {
             "group": "Analytique",
             "pages": [
-              "analytique/statistiques"
+              "analytique/statistiques",
+              "analytique/par-produit"
             ]
           },
           {
@@ -179,7 +180,8 @@
           {
             "group": "Analytics",
             "pages": [
-              "en/analytique/statistiques"
+              "en/analytique/statistiques",
+              "en/analytique/par-produit"
             ]
           },
           {
