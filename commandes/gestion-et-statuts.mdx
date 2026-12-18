@@ -1,35 +1,51 @@
 ---
-title: Gestion des Commandes & Statuts COD
-description: Suivre le pipeline des commandes Cash on Delivery, de la prise de commande à l'encaissement.
+title: Commandes et statuts
+description: Traiter une commande payée à la livraison, de l'appel à la vente.
 ---
 
-# Gestion des Commandes & Statuts COD
+Chaque commande passée sur ta boutique arrive dans **Commandes**, avec une notification.
 
-Le traitement efficace des commandes est le cœur de métier de tout vendeur en Cash on Delivery. Shafrik propose une gestion de commande structurée par statuts clairs.
+## Les cinq statuts
 
----
+| Statut | Ce que ça veut dire | Ce que tu fais |
+|---|---|---|
+| **À appeler** | Nouvelle commande | Appelle le client pour avoir son accord |
+| **Client d'accord** | Le client a dit oui au téléphone | Prépare le colis et envoie-le |
+| **Programmée** | Le client veut être livré à une date précise | Livre-le ce jour-là |
+| **Livrée et payée** | Le client a reçu le colis et a payé | C'est une vraie vente |
+| **Annulée** | Pas de vente | Rien |
 
-## Le Pipeline des Statuts COD
+Sous le statut, un détail en petit précise où tu en es : « Ne répond pas, 2 appels », « À rappeler le 12 », « Chez le livreur », « Livraison prévue le 15 ».
 
-- **À traiter (Pending)** : Nouvelle commande reçue en attente d'appel ou de relance WhatsApp.
-- **Confirmée (Confirmed)** : Le client a confirmé sa présence et son adresse par téléphone ou via Molia Closer IA.
-- **En préparation / Programmée (Processing / Scheduled)** : Le colis est prêt et planifié pour livraison.
-- **Expédiée (Shipped)** : Le colis est remis au livreur.
-- **Livrée (Delivered)** : Le client a reçu son produit et le paiement en espèces/Mobile Money a été encaissé.
-- **Injoignable / Repasser (Unreachable / Rescheduled)** : Le client ne répond pas au téléphone ou a demandé de relivrer plus tard.
-- **Annulée (Cancelled)** : Commande annulée ou refusée par le client.
+## Traiter une commande
 
----
+1. Appuie sur la commande : son panneau s'ouvre.
+2. Appelle le client avec le bouton d'appel, ou écris-lui sur WhatsApp.
+3. Appuie sur le bouton d'action qui correspond à sa réponse :
+   - **Il est d'accord**, **Programmer**, **Ne répond pas**, **À rappeler** ou **Il refuse**.
+4. Quand le colis part : **Remis au livreur**. Quand il est payé : **Livrée et payée**.
 
-## Gestion des Paniers Abandonnés
+<Tip>
+  Sur téléphone, glisse le panneau à gauche ou à droite pour passer à la commande suivante, et vers le bas pour le fermer.
+</Tip>
 
-Dans l'onglet **Paniers Abandonnés**, consultez la liste des prospects ayant renseigné leur numéro sans aller au bout du formulaire. Vous pouvez lancer un appel direct ou laisser le Closer IA WhatsApp effectuer la relance.
+## Dans le panneau d'une commande
 
-<CardGroup cols={2}>
-  <Card title="Gérer mes commandes" icon="box" href="https://shafrik.com/dashboard/orders">
-    Consulter la liste et le détail de vos commandes COD.
-  </Card>
-  <Card title="Voir les paniers abandonnés" icon="cart-shopping" href="https://shafrik.com/dashboard/orders/abandoned">
-    Relancer les prospects indécis.
-  </Card>
-</CardGroup>
+- Les réponses du client au formulaire.
+- Les notes de l'équipe, avec photo si besoin.
+- L'historique de chaque changement.
+- L'impression de la facture et du bon de livraison.
+
+## Ajouter une commande à la main
+
+Une commande reçue par téléphone ou en boutique ? Appuie sur **Nouvelle commande**.
+
+<Warning>
+  Une commande ne se supprime jamais. Si elle n'aboutit pas, passe-la en **Annulée** : elle reste dans ton historique.
+</Warning>
+
+Si MOLIA est connectée à ton WhatsApp, elle confirme les commandes et met à jour les statuts pour toi. Voir [Closer IA WhatsApp](/molia-ia/closer-whatsapp).
+
+<Card title="Ouvrir mes commandes" icon="box" href="https://shafrik.com/dashboard/boutique/commandes">
+  Voir la liste des commandes.
+</Card>

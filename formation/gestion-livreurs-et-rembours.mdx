@@ -1,38 +1,34 @@
 ---
-title: Réduire les Refus à la Livraison
-description: Méthode simple pour faire passer vos livraisons réussies de 60% à plus de 90%.
+title: Réduire les refus à la livraison
+description: Une méthode simple pour que plus de colis arrivent et soient payés.
 ---
 
-# Comment Éviter les Colis Refusés en COD ?
+Le plus gros risque en paiement à la livraison, c'est le client qui ne répond pas au livreur ou qui refuse le colis. Voici comment le réduire.
 
-Le principal problème en Cash on Delivery est le client qui ne répond pas au livreur ou qui annule au dernier moment. Voici la méthode étape par étape pour sécuriser vos livraisons.
+## Étape 1 : confirmer avant d'envoyer
 
----
+N'envoie jamais un colis sans avoir vérifié avec le client :
 
-## Étape 1 : Valider l'Adresse exacte par Téléphone ou WhatsApp
+- qu'il sera là le jour de la livraison ;
+- son quartier et un repère connu (« derrière la pharmacie ») ;
+- qu'il aura l'argent, en espèces ou en mobile money.
 
-Ne remettez jamais un colis au livreur sans avoir confirmé 3 éléments :
-- Le client est-il bien à la maison ou à son lieu de travail aujourd'hui ?
-- Le quartier et un repère connu sont-ils clairs (ex: *Derrière la pharmacie du quartier*) ?
-- A-t-il l'argent en espèces ou sur son compte Mobile Money (Orange Money, Wave, MTN, Moov) ?
+Quand il est d'accord, appuie sur **Il est d'accord**. S'il veut un autre jour, **Programmer**.
 
----
+## Étape 2 : préparer la tournée
 
-## Étape 2 : Le Message Telegram du Matin
+1. Chaque matin, regarde les commandes **Client d'accord** et **Programmée** du jour.
+2. Envoie la liste à ton livreur, par [Google Sheets](/tracking/google-sheets) ou avec le bon de livraison imprimé.
+3. Appuie sur **Remis au livreur** pour chaque colis parti.
 
-Chaque matin à 8h :
-1. Exportez vos commandes du jour vers **Google Sheets** (configuré dans **Paramètres** -> **Intégrations**).
-2. Transmettez la liste à votre livreur.
-3. Le Closer IA WhatsApp envoie automatiquement un court rappel amical au client pour lui indiquer que son livreur passera dans la journée.
+## Étape 3 : si le client ne répond pas
 
----
+N'annule pas tout de suite.
 
-## Étape 3 : Que faire si le Client ne Répond Pas ?
+1. Appuie sur **Ne répond pas** : le nombre d'appels est compté.
+2. Ou **À rappeler** avec une date.
+3. Si WhatsApp est connecté, MOLIA relance le client pour toi. Voir [Relances automatiques](/whatsapp/relances-automatiques).
 
-Ne marquez pas la commande comme annulée immédiatement !
-- Passez la commande au statut **Injoignable / Repasser**.
-- Laissez le Closer IA WhatsApp relancer le client à 18h lorsque la journée de travail est terminée.
+## Étape 4 : apprendre de tes refus
 
-<Card title="Gérer le suivi des commandes" icon="box" href="https://shafrik.com/dashboard/orders">
-  Consulter le statut de vos livraisons dans votre espace vendeur Shafrik.
-</Card>
+Dans l'[analytique](/analytique/statistiques), le tableau **Du visiteur à la livraison** montre où tu perds des commandes, et **Villes** les zones qui livrent le mieux.

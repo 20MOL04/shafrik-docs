@@ -1,11 +1,11 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Shafrik Documentation",
+  "name": "Shafrik",
   "colors": {
-    "primary": "#635BFF",
-    "light": "#817BFF",
-    "dark": "#4B43E0"
+    "primary": "#8A2BE2",
+    "light": "#A35BEB",
+    "dark": "#6E1FC0"
   },
   "favicon": "/favicon.png",
   "logo": {
@@ -13,78 +13,216 @@
     "dark": "/logo/dark.svg"
   },
   "navigation": {
-    "pages": [
+    "languages": [
       {
-        "group": "Prise en main & Formation",
-        "pages": [
-          "index",
-          "quickstart",
-          "formation/introduction-cod",
-          "formation/guide-debutant-pas-a-pas",
-          "formation/conversion-et-aov",
-          "formation/gestion-livreurs-et-rembours",
-          "formation/publicite-facebook-tiktok-afrique"
+        "language": "fr",
+        "default": true,
+        "groups": [
+          {
+            "group": "Bien démarrer",
+            "pages": [
+              "index",
+              "quickstart",
+              "prise-en-main/tableau-de-bord",
+              "prise-en-main/activer-ma-boutique",
+              "compte/mon-compte",
+              "aide/centre-d-aide"
+            ]
+          },
+          {
+            "group": "Produits",
+            "pages": [
+              "produits/creer-un-produit",
+              "molia-ia/generateur-produits",
+              "produits/collections"
+            ]
+          },
+          {
+            "group": "Ma boutique",
+            "pages": [
+              "boutique/themes",
+              "boutique/personnaliser"
+            ]
+          },
+          {
+            "group": "Commandes et clients",
+            "pages": [
+              "commandes/gestion-et-statuts",
+              "commandes/paniers-abandonnes",
+              "clients/fiche-et-segments"
+            ]
+          },
+          {
+            "group": "Marketing",
+            "pages": [
+              "marketing/codes-promo",
+              "marketing/offres",
+              "marketing/avis-clients"
+            ]
+          },
+          {
+            "group": "MOLIA",
+            "pages": [
+              "molia-ia/coach-compagnon",
+              "molia-ia/closer-whatsapp",
+              "whatsapp/connexion-bridge",
+              "molia-ia/inbox",
+              "whatsapp/relances-automatiques",
+              "molia-ia/messages-molia"
+            ]
+          },
+          {
+            "group": "Analytique",
+            "pages": [
+              "analytique/statistiques"
+            ]
+          },
+          {
+            "group": "Argent",
+            "pages": [
+              "argent/abonnement-et-credits",
+              "argent/payer-dans-l-application",
+              "argent/mon-argent"
+            ]
+          },
+          {
+            "group": "Nom de domaine",
+            "pages": [
+              "domaine/sous-domaine",
+              "domaine/domaine-personnalise",
+              "domaine/acheter-un-domaine"
+            ]
+          },
+          {
+            "group": "Paramètres",
+            "pages": [
+              "formulaire/config-formulaire",
+              "formulaire/boutons-urgences",
+              "notifications/email-telegram",
+              "langues/boutique-et-checkout",
+              "tracking/pixels-meta-tiktok",
+              "tracking/google-sheets",
+              "equipe/collaborateurs"
+            ]
+          },
+          {
+            "group": "Apprendre et grandir",
+            "pages": [
+              "formation/espace-formation",
+              "formation/introduction-cod",
+              "formation/guide-debutant-pas-a-pas",
+              "formation/conversion-et-aov",
+              "formation/gestion-livreurs-et-rembours",
+              "formation/publicite-facebook-tiktok-afrique",
+              "affiliation/programme",
+              "outils/outils-gratuits"
+            ]
+          }
         ]
       },
       {
-        "group": "Suite Molia IA",
-        "pages": [
-          "molia-ia/generateur-produits",
-          "molia-ia/coach-compagnon",
-          "molia-ia/closer-whatsapp"
-        ]
-      },
-      {
-        "group": "Nom de domaine",
-        "pages": [
-          "domaine/sous-domaine",
-          "domaine/domaine-personnalise"
-        ]
-      },
-      {
-        "group": "Formulaire & Checkout COD",
-        "pages": [
-          "formulaire/config-formulaire",
-          "formulaire/boutons-urgences"
-        ]
-      },
-      {
-        "group": "Gestion des Commandes & Clients",
-        "pages": [
-          "commandes/gestion-et-statuts"
-        ]
-      },
-      {
-        "group": "Notifications & Alerteurs",
-        "pages": [
-          "notifications/email-telegram"
-        ]
-      },
-      {
-        "group": "WhatsApp & Relances",
-        "pages": [
-          "whatsapp/connexion-bridge",
-          "whatsapp/relances-automatiques"
-        ]
-      },
-      {
-        "group": "Pixels & Intégrations",
-        "pages": [
-          "tracking/pixels-meta-tiktok",
-          "tracking/google-sheets"
-        ]
-      },
-      {
-        "group": "Langues & Internationalisation",
-        "pages": [
-          "langues/boutique-et-checkout"
-        ]
-      },
-      {
-        "group": "Équipe & Facturation",
-        "pages": [
-          "equipe/collaborateurs",
-          "equipe/facturation-credits"
+        "language": "en",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "en/index",
+              "en/quickstart",
+              "en/prise-en-main/tableau-de-bord",
+              "en/prise-en-main/activer-ma-boutique",
+              "en/compte/mon-compte",
+              "en/aide/centre-d-aide"
+            ]
+          },
+          {
+            "group": "Products",
+            "pages": [
+              "en/produits/creer-un-produit",
+              "en/molia-ia/generateur-produits",
+              "en/produits/collections"
+            ]
+          },
+          {
+            "group": "My store",
+            "pages": [
+              "en/boutique/themes",
+              "en/boutique/personnaliser"
+            ]
+          },
+          {
+            "group": "Orders and customers",
+            "pages": [
+              "en/commandes/gestion-et-statuts",
+              "en/commandes/paniers-abandonnes",
+              "en/clients/fiche-et-segments"
+            ]
+          },
+          {
+            "group": "Marketing",
+            "pages": [
+              "en/marketing/codes-promo",
+              "en/marketing/offres",
+              "en/marketing/avis-clients"
+            ]
+          },
+          {
+            "group": "MOLIA",
+            "pages": [
+              "en/molia-ia/coach-compagnon",
+              "en/molia-ia/closer-whatsapp",
+              "en/whatsapp/connexion-bridge",
+              "en/molia-ia/inbox",
+              "en/whatsapp/relances-automatiques",
+              "en/molia-ia/messages-molia"
+            ]
+          },
+          {
+            "group": "Analytics",
+            "pages": [
+              "en/analytique/statistiques"
+            ]
+          },
+          {
+            "group": "Money",
+            "pages": [
+              "en/argent/abonnement-et-credits",
+              "en/argent/payer-dans-l-application",
+              "en/argent/mon-argent"
+            ]
+          },
+          {
+            "group": "Domain name",
+            "pages": [
+              "en/domaine/sous-domaine",
+              "en/domaine/domaine-personnalise",
+              "en/domaine/acheter-un-domaine"
+            ]
+          },
+          {
+            "group": "Settings",
+            "pages": [
+              "en/formulaire/config-formulaire",
+              "en/formulaire/boutons-urgences",
+              "en/notifications/email-telegram",
+              "en/langues/boutique-et-checkout",
+              "en/tracking/pixels-meta-tiktok",
+              "en/tracking/google-sheets",
+              "en/equipe/collaborateurs"
+            ]
+          },
+          {
+            "group": "Learn and grow",
+            "pages": [
+              "en/formation/espace-formation",
+              "en/formation/introduction-cod",
+              "en/formation/guide-debutant-pas-a-pas",
+              "en/formation/conversion-et-aov",
+              "en/formation/gestion-livreurs-et-rembours",
+              "en/formation/publicite-facebook-tiktok-afrique",
+              "en/affiliation/programme",
+              "en/outils/outils-gratuits"
+            ]
+          }
         ]
       }
     ]
@@ -98,18 +236,14 @@
     ],
     "primary": {
       "type": "button",
-      "label": "Accéder au Dashboard",
+      "label": "Ouvrir mon tableau de bord",
       "href": "https://shafrik.com/dashboard"
     }
   },
   "contextual": {
     "options": [
       "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "cursor"
+      "view"
     ]
   },
   "footer": {
@@ -117,5 +251,15 @@
       "x": "https://x.com/shafrik",
       "linkedin": "https://linkedin.com/company/shafrik"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/equipe/facturation-credits",
+      "destination": "/argent/abonnement-et-credits"
+    },
+    {
+      "source": "/en/equipe/facturation-credits",
+      "destination": "/en/argent/abonnement-et-credits"
+    }
+  ]
 }
