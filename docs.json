@@ -102,6 +102,7 @@
               "notifications/email-telegram",
               "langues/boutique-et-checkout",
               "tracking/pixels-meta-tiktok",
+              "tracking/exclure-audience-network",
               "tracking/google-sheets",
               "equipe/collaborateurs"
             ]
@@ -208,6 +209,7 @@
               "en/notifications/email-telegram",
               "en/langues/boutique-et-checkout",
               "en/tracking/pixels-meta-tiktok",
+              "en/tracking/exclure-audience-network",
               "en/tracking/google-sheets",
               "en/equipe/collaborateurs"
             ]

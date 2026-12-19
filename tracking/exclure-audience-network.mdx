@@ -1,0 +1,91 @@
+---
+title: Exclure Audience Network de tes publicités
+description: Pourquoi les commandes d'Audience Network livrent mal, et comment le retirer de tes publicités Meta.
+---
+
+Audience Network, ce sont les applications et les sites hors de Facebook et d'Instagram où Meta affiche aussi tes publicités : jeux, applications gratuites, sites de partenaires. Sur une boutique au paiement à la livraison, ce placement amène beaucoup de commandes qui ne seront jamais livrées.
+
+## Pourquoi l'exclure
+
+Sur toutes les boutiques Shafrik, sur 30 jours (relevé du 19/12/2026), parmi les commandes dont on connaît le résultat (livrées, annulées ou injoignables) :
+
+- **Facebook** : environ **55 %** des commandes sont livrées.
+- **Audience Network** : environ **10 %** des commandes sont livrées.
+
+Une commande sur dix seulement arrive chez le client. Les autres sont des clics par erreur dans un jeu, des numéros faux ou des personnes qui ne répondent jamais. Tu paies la publicité, tu prépares le colis, tu paies parfois le livreur, pour rien.
+
+Pire : Meta voit ces commandes comme des achats réussis et met encore plus de ton budget sur Audience Network. L'exclure, c'est remettre ton argent là où les clients reçoivent vraiment leur colis.
+
+<Note>
+  Tes commandes ne sont jamais bloquées par Shafrik, quelle que soit leur source, et ton pixel continue d'envoyer chaque commande créée comme avant. C'est dans ton compte publicitaire Meta que tu choisis où tes publicités s'affichent.
+</Note>
+
+## Voir le problème dans ta boutique
+
+1. Ouvre **Commandes** : chaque commande porte une petite étiquette de source (Facebook, Instagram, Audience Network, WhatsApp, TikTok...).
+2. Ouvre **Analytique** : la carte **Livraison par source** donne, pour chaque source, les commandes, les livrées, les annulées ou injoignables, celles encore en cours, et le taux de livraison.
+3. Sur l'**accueil**, une alerte apparaît quand Audience Network dépasse 15 % de tes commandes sur 30 jours (au moins 10 commandes). Elle te donne tes propres chiffres : livrées sur 10 pour Audience Network et pour Facebook.
+
+La source vient des paramètres de suivi de tes publicités (`utm_source`). Meta y écrit `an` pour Audience Network, `fb` pour Facebook, `ig` pour Instagram.
+
+## Méthode 1 : l'exclure pour tout le compte publicitaire (recommandée)
+
+C'est la seule méthode qui bloque Audience Network partout, sur toutes tes campagnes, présentes et futures.
+
+1. Ouvre le **Gestionnaire de publicités** de Meta sur un ordinateur (adsmanager.facebook.com).
+2. Clique sur l'icône des **paramètres** (la roue dentée) en bas du menu de gauche.
+3. Ouvre **Paramètres publicitaires** (en anglais : Advertising settings).
+4. Descends jusqu'à **Contrôles de placement** (en anglais : Placement controls).
+5. Clique sur **Modifier**.
+6. Coche **Mon entreprise peut uniquement faire de la publicité sur des placements spécifiques** (en anglais : My business can only advertise on specific placements).
+7. Décoche **Audience Network**, et laisse cochés Facebook, Instagram et Messenger.
+8. Enregistre.
+
+<Warning>
+  Meta peut mettre jusqu'à 48 heures à appliquer ce réglage. Les noms des menus changent parfois selon la langue de ton interface et les mises à jour de Meta : cherche « placement » dans les paramètres du compte si tu ne trouves pas l'entrée.
+</Warning>
+
+## Méthode 2 : l'exclure dans un ensemble de publicités
+
+Utile si tu ne peux pas toucher aux paramètres du compte. Moins sûre : Meta peut encore dépenser une petite part du budget sur un placement exclu si tu oublies la deuxième case.
+
+1. Ouvre ton ensemble de publicités dans le Gestionnaire de publicités.
+2. Dans **Placements**, choisis **Placements manuels**.
+3. Décoche **Audience Network**.
+4. Décoche aussi **Autoriser une dépense limitée sur les placements exclus** (en anglais : Allow limited spending to excluded placements). Sans cela, Meta peut y dépenser jusqu'à 5 % du budget.
+5. Publie les modifications.
+
+Sur certains comptes, Meta ne propose plus le choix manuel des placements pour les campagnes Ventes. Dans ce cas, passe par la méthode 1.
+
+## Méthode 3 : campagnes Advantage+, la règle de valeur à moins 90 %
+
+Les campagnes Advantage+ choisissent les placements toutes seules. Si tu ne peux pas exclure Audience Network, baisse au maximum ce que Meta accepte de payer pour lui.
+
+1. Dans le Gestionnaire de publicités, ouvre le menu **Tous les outils**.
+2. Ouvre **Règles de valeur** (en anglais : Value rules).
+3. Crée un nouveau jeu de règles.
+4. Choisis le critère **Placement**, puis **Audience Network**.
+5. Choisis **Diminuer** et indique **90 %**, le maximum autorisé par Meta.
+6. Enregistre le jeu de règles.
+7. Ouvre ta campagne Advantage+, et dans l'ensemble de publicités, active ce jeu de règles dans la section **Règles de valeur**.
+8. Publie les modifications.
+
+Meta prévient que le coût moyen par résultat peut augmenter. C'est normal : tu payes un peu plus cher des commandes qui, elles, sont livrées.
+
+## Après le changement
+
+Laisse tourner une à deux semaines, puis regarde **Livraison par source** dans l'analytique : la part d'Audience Network doit tomber à presque rien, et ton taux de livraison global doit monter.
+
+## Questions fréquentes
+
+**Est-ce que j'aurai moins de commandes ?** Un peu moins de commandes créées, oui, mais plus de commandes livrées pour le même budget. C'est la livraison qui te paie, pas la commande.
+
+**Shafrik peut-il bloquer ces commandes pour moi ?** Non, et c'est voulu : une partie de ces clients sont réels, et Shafrik ne refuse jamais une commande. Le bon endroit pour agir, c'est ton compte publicitaire.
+
+**Je ne vois aucune étiquette de source sur mes commandes.** Tes publicités n'envoient pas de paramètres de suivi. Les commandes sans paramètre apparaissent « Sans source » dans l'analytique.
+
+**MOLIA peut-il m'aider ?** Oui. Demande-lui « Pourquoi mes commandes Audience Network ne sont pas livrées ? » : il lit tes chiffres de livraison par source et te redonne ces étapes.
+
+<Card title="Voir la livraison par source" icon="chart-line" href="https://shafrik.com/dashboard/analytique">
+  Ouvrir mon analytique.
+</Card>

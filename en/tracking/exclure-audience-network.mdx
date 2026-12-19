@@ -1,0 +1,91 @@
+---
+title: Exclude Audience Network from your ads
+description: Why Audience Network orders rarely get delivered, and how to remove it from your Meta ads.
+---
+
+Audience Network is the apps and websites outside Facebook and Instagram where Meta also shows your ads: games, free apps, partner sites. For a cash on delivery store, this placement brings many orders that will never be delivered.
+
+## Why exclude it
+
+Across all Shafrik stores, over 30 days (measured on 19/12/2026), among orders with a known outcome (delivered, cancelled or unreachable):
+
+- **Facebook**: about **55%** of orders are delivered.
+- **Audience Network**: about **10%** of orders are delivered.
+
+Only one order in ten reaches the customer. The others are accidental clicks inside a game, fake numbers or people who never answer. You pay for the ad, you prepare the parcel, sometimes you pay the courier, for nothing.
+
+Worse: Meta sees these orders as successful purchases and moves even more of your budget to Audience Network. Excluding it puts your money back where customers actually receive their parcel.
+
+<Note>
+  Shafrik never blocks an order, whatever its source, and your pixel keeps sending every created order as before. Where your ads are shown is chosen in your Meta ad account.
+</Note>
+
+## See the problem in your store
+
+1. Open **Orders**: every order carries a small source tag (Facebook, Instagram, Audience Network, WhatsApp, TikTok...).
+2. Open **Analytics**: the **Delivery by source** card shows, for each source, orders, delivered, cancelled or unreachable, still in progress, and the delivery rate.
+3. On the **home** screen, an alert appears when Audience Network is more than 15% of your orders over 30 days (at least 10 orders). It gives your own figures: delivered out of 10 for Audience Network and for Facebook.
+
+The source comes from your ads' tracking parameters (`utm_source`). Meta writes `an` for Audience Network, `fb` for Facebook, `ig` for Instagram.
+
+## Method 1: exclude it for the whole ad account (recommended)
+
+This is the only method that blocks Audience Network everywhere, on all your campaigns, current and future.
+
+1. Open Meta **Ads Manager** on a computer (adsmanager.facebook.com).
+2. Click the **settings** icon (the gear) at the bottom of the left menu.
+3. Open **Advertising settings**.
+4. Scroll down to **Placement controls**.
+5. Click **Edit**.
+6. Tick **My business can only advertise on specific placements**.
+7. Untick **Audience Network**, and leave Facebook, Instagram and Messenger ticked.
+8. Save.
+
+<Warning>
+  Meta can take up to 48 hours to apply this setting. Menu names sometimes change with your interface language and Meta updates: search for "placement" in the account settings if you cannot find the entry.
+</Warning>
+
+## Method 2: exclude it in an ad set
+
+Useful if you cannot change the account settings. Less safe: Meta can still spend a small part of the budget on an excluded placement if you forget the second box.
+
+1. Open your ad set in Ads Manager.
+2. In **Placements**, choose **Manual placements**.
+3. Untick **Audience Network**.
+4. Also untick **Allow limited spending to excluded placements**. Without it, Meta can spend up to 5% of the budget there.
+5. Publish the changes.
+
+On some accounts, Meta no longer offers manual placements for Sales campaigns. In that case, use method 1.
+
+## Method 3: Advantage+ campaigns, the minus 90% value rule
+
+Advantage+ campaigns pick placements on their own. If you cannot exclude Audience Network, lower as much as possible what Meta is willing to pay for it.
+
+1. In Ads Manager, open the **All tools** menu.
+2. Open **Value rules**.
+3. Create a new rule set.
+4. Choose the **Placement** criterion, then **Audience Network**.
+5. Choose **Decrease** and enter **90%**, the maximum Meta allows.
+6. Save the rule set.
+7. Open your Advantage+ campaign, and in the ad set, turn on this rule set in the **Value rules** section.
+8. Publish the changes.
+
+Meta warns that the average cost per result may increase. That is expected: you pay a bit more for orders that actually get delivered.
+
+## After the change
+
+Let it run for one to two weeks, then look at **Delivery by source** in analytics: Audience Network's share should drop to almost nothing, and your overall delivery rate should go up.
+
+## Frequently asked questions
+
+**Will I get fewer orders?** A few fewer created orders, yes, but more delivered orders for the same budget. Delivery pays you, not the order.
+
+**Can Shafrik block these orders for me?** No, on purpose: some of these customers are real, and Shafrik never refuses an order. The right place to act is your ad account.
+
+**I see no source tag on my orders.** Your ads do not send tracking parameters. Orders without parameters show as "No source" in analytics.
+
+**Can MOLIA help?** Yes. Ask it "Why are my Audience Network orders not delivered?": it reads your delivery by source and gives you these steps again.
+
+<Card title="See delivery by source" icon="chart-line" href="https://shafrik.com/dashboard/analytique">
+  Open my analytics.
+</Card>
