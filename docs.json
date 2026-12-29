@@ -26,7 +26,8 @@
               "prise-en-main/tableau-de-bord",
               "prise-en-main/activer-ma-boutique",
               "compte/mon-compte",
-              "aide/centre-d-aide"
+              "aide/centre-d-aide",
+              "aide/pas-de-commandes"
             ]
           },
           {
@@ -34,7 +35,8 @@
             "pages": [
               "produits/creer-un-produit",
               "molia-ia/generateur-produits",
-              "produits/collections"
+              "produits/collections",
+              "produits/gerer-le-stock"
             ]
           },
           {
@@ -50,6 +52,18 @@
               "commandes/gestion-et-statuts",
               "commandes/paniers-abandonnes",
               "clients/fiche-et-segments"
+            ]
+          },
+          {
+            "group": "Paiement à la livraison",
+            "pages": [
+              "livraison/activer-le-paiement-a-la-livraison",
+              "livraison/confirmer-une-commande",
+              "livraison/zones-et-frais",
+              "livraison/travailler-avec-un-livreur",
+              "livraison/encaisser-l-argent-du-livreur",
+              "livraison/retour-ou-echange",
+              "livraison/fausses-commandes"
             ]
           },
           {
@@ -133,7 +147,8 @@
               "en/prise-en-main/tableau-de-bord",
               "en/prise-en-main/activer-ma-boutique",
               "en/compte/mon-compte",
-              "en/aide/centre-d-aide"
+              "en/aide/centre-d-aide",
+              "en/aide/pas-de-commandes"
             ]
           },
           {
@@ -141,7 +156,8 @@
             "pages": [
               "en/produits/creer-un-produit",
               "en/molia-ia/generateur-produits",
-              "en/produits/collections"
+              "en/produits/collections",
+              "en/produits/gerer-le-stock"
             ]
           },
           {
@@ -157,6 +173,18 @@
               "en/commandes/gestion-et-statuts",
               "en/commandes/paniers-abandonnes",
               "en/clients/fiche-et-segments"
+            ]
+          },
+          {
+            "group": "Cash on delivery",
+            "pages": [
+              "en/livraison/activer-le-paiement-a-la-livraison",
+              "en/livraison/confirmer-une-commande",
+              "en/livraison/zones-et-frais",
+              "en/livraison/travailler-avec-un-livreur",
+              "en/livraison/encaisser-l-argent-du-livreur",
+              "en/livraison/retour-ou-echange",
+              "en/livraison/fausses-commandes"
             ]
           },
           {

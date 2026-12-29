@@ -1,0 +1,57 @@
+---
+title: Comment travailler avec un livreur
+sidebarTitle: Travailler avec un livreur
+description: Préparer les colis, donner les bonnes informations et suivre chaque livraison.
+updated: "2026-12-29"
+---
+
+**En bref.** Le livreur a besoin de quatre choses : un nom, un numéro, un lieu précis et la somme à encaisser. Shafrik les imprime pour toi.
+
+## Avant de commencer
+
+Mets-toi d'accord avec ton livreur sur :
+
+- son prix par colis livré, et par colis refusé ;
+- le moment où il te remet l'argent : le soir même, si possible ;
+- ce qu'il fait quand le client ne répond pas : il t'appelle avant de repartir.
+
+## Préparer la tournée
+
+1. Dans **Commandes**, filtre par statut : **Client d'accord**, puis **Programmée** pour les livraisons du jour.
+2. Ouvre une commande. Dans **Facture et colis**, appuie sur **Imprimer l'étiquette du colis**. Sans petite imprimante, choisis **Étiquette sur une feuille A4**.
+3. Colle l'étiquette. Elle porte le client, son adresse et la somme **À encaisser à la livraison**.
+4. Quand le colis part, appuie sur **Remis au livreur**.
+
+<Frame caption="(1) Facture et colis, (2) imprimer la facture ou l'étiquette, l'envoyer au client. Données d'exemple.">
+  <img src="/images/commandes/facture-colis.webp" alt="Panneau d'une commande, choix Facture et colis ouvert" />
+</Frame>
+
+## Lui donner la liste sans imprimer
+
+Connecte [Google Sheets](/tracking/google-sheets) : chaque commande s'ajoute dans une feuille que tu partages avec lui.
+
+## Au retour
+
+| Ce qui s'est passé | Ce que tu fais |
+|---|---|
+| Livré et payé | **Livrée et payée** |
+| Le client veut un autre jour | **Changer la date** |
+| Le client a refusé | Menu **…**, puis **Annuler, colis refusé** |
+
+**Résultat attendu.** Le soir, aucune commande du jour ne reste sans réponse, et tu sais combien ton livreur te doit.
+
+<Warning>
+  Appuie sur **Livrée et payée** seulement quand le client a payé. C'est ce bouton qui compte la vente dans tes chiffres.
+</Warning>
+
+## Si ça ne marche pas
+
+**Le livreur ne trouve pas l'adresse.** Demande toujours un repère connu pendant l'appel, et écris-le dans les notes de la commande.
+
+**MOLIA écrit à mon livreur.** Ajoute son numéro aux contacts ignorés, dans **Paramètres**, **Closer IA & WhatsApp**.
+
+Ensuite : [Encaisser l'argent du livreur](/livraison/encaisser-l-argent-du-livreur).
+
+<Card title="Ouvrir mes commandes" icon="box" href="https://shafrik.com/dashboard/boutique/commandes">
+  Préparer la tournée.
+</Card>
