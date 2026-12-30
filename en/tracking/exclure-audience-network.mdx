@@ -2,7 +2,7 @@
 title: How to exclude Audience Network from your ads
 sidebarTitle: Exclude Audience Network from your ads
 description: Why Audience Network orders rarely get delivered, and how to remove it from your Meta ads.
-updated: "2026-12-19"
+updated: "2026-12-30"
 ---
 
 Audience Network is the apps and websites outside Facebook and Instagram where Meta also shows your ads: games, free apps, partner sites. For a cash on delivery store, this placement brings many orders that will never be delivered.
@@ -28,6 +28,14 @@ Worse: Meta sees these orders as successful purchases and moves even more of you
 2. Open **Analytics**: the **Delivery by source** card shows, for each source, orders, delivered, cancelled or unreachable, still in progress, and the delivery rate.
 3. On the **home** screen, an alert appears when Audience Network is more than 15% of your orders over 30 days (at least 10 orders). It gives your own figures: delivered out of 10 for Audience Network and for Facebook.
 
+<Frame caption="Analytics: the Delivery by source card, with sample figures.">
+  <img src="/images/en/tracking/audience-network-livraison-par-source.webp" alt="Delivery by source: Facebook delivers 55%, Audience Network 11%" />
+</Frame>
+
+<Frame caption="Home: the alert shown when Audience Network is costing you parcels, with sample figures.">
+  <img src="/images/en/tracking/audience-network-alerte.webp" alt="Home screen alert about Audience Network orders" />
+</Frame>
+
 The source comes from your ads' tracking parameters (`utm_source`). Meta writes `an` for Audience Network, `fb` for Facebook, `ig` for Instagram.
 
 ## Method 1: exclude it for the whole ad account (recommended)
@@ -43,6 +51,10 @@ This is the only method that blocks Audience Network everywhere, on all your cam
 7. Untick **Audience Network**, and leave Facebook, Instagram and Messenger ticked.
 8. Save.
 
+<Frame caption="(1) Tick specific placements, (2) untick Audience Network, (3) save. Simplified illustration.">
+  <img src="/images/en/tracking/audience-network-compte.webp" alt="Account placement controls, Audience Network unticked" />
+</Frame>
+
 <Warning>
   Meta can take up to 48 hours to apply this setting. Menu names sometimes change with your interface language and Meta updates: search for "placement" in the account settings if you cannot find the entry.
 </Warning>
@@ -56,6 +68,10 @@ Useful if you cannot change the account settings. Less safe: Meta can still spen
 3. Untick **Audience Network**.
 4. Also untick **Allow limited spending to excluded placements**. Without it, Meta can spend up to 5% of the budget there.
 5. Publish the changes.
+
+<Frame caption="(1) Choose Manual placements, (2) untick Audience Network, (3) untick limited spending. Simplified illustration.">
+  <img src="/images/en/tracking/audience-network-ensemble.webp" alt="Manual placements of an ad set, Audience Network and limited spending unticked" />
+</Frame>
 
 On some accounts, Meta no longer offers manual placements for Sales campaigns. In that case, use method 1.
 
@@ -71,6 +87,10 @@ Advantage+ campaigns pick placements on their own. If you cannot exclude Audienc
 6. Save the rule set.
 7. Open your Advantage+ campaign, and in the ad set, turn on this rule set in the **Value rules** section.
 8. Publish the changes.
+
+<Frame caption="(1) Audience Network, (2) decrease by 90%, (3) save. Simplified illustration.">
+  <img src="/images/en/tracking/audience-network-regle-de-valeur.webp" alt="Value rule: Audience Network placement decreased by 90%" />
+</Frame>
 
 Meta warns that the average cost per result may increase. That is expected: you pay a bit more for orders that actually get delivered.
 

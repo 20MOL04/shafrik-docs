@@ -2,7 +2,7 @@
 title: Comment exclure Audience Network de tes publicités
 sidebarTitle: Exclure Audience Network de tes publicités
 description: Pourquoi les commandes d'Audience Network livrent mal, et comment le retirer de tes publicités Meta.
-updated: "2026-12-19"
+updated: "2026-12-30"
 ---
 
 Audience Network, ce sont les applications et les sites hors de Facebook et d'Instagram où Meta affiche aussi tes publicités : jeux, applications gratuites, sites de partenaires. Sur une boutique au paiement à la livraison, ce placement amène beaucoup de commandes qui ne seront jamais livrées.
@@ -28,6 +28,14 @@ Pire : Meta voit ces commandes comme des achats réussis et met encore plus de t
 2. Ouvre **Analytique** : la carte **Livraison par source** donne, pour chaque source, les commandes, les livrées, les annulées ou injoignables, celles encore en cours, et le taux de livraison.
 3. Sur l'**accueil**, une alerte apparaît quand Audience Network dépasse 15 % de tes commandes sur 30 jours (au moins 10 commandes). Elle te donne tes propres chiffres : livrées sur 10 pour Audience Network et pour Facebook.
 
+<Frame caption="Analytique : la carte Livraison par source, avec des chiffres d'exemple.">
+  <img src="/images/tracking/audience-network-livraison-par-source.webp" alt="Livraison par source : Facebook livre 55 %, Audience Network 11 %" />
+</Frame>
+
+<Frame caption="Accueil : l'alerte quand Audience Network te fait perdre des colis, avec des chiffres d'exemple.">
+  <img src="/images/tracking/audience-network-alerte.webp" alt="Alerte de l'accueil sur les commandes Audience Network" />
+</Frame>
+
 La source vient des paramètres de suivi de tes publicités (`utm_source`). Meta y écrit `an` pour Audience Network, `fb` pour Facebook, `ig` pour Instagram.
 
 ## Méthode 1 : l'exclure pour tout le compte publicitaire (recommandée)
@@ -43,6 +51,10 @@ C'est la seule méthode qui bloque Audience Network partout, sur toutes tes camp
 7. Décoche **Audience Network**, et laisse cochés Facebook, Instagram et Messenger.
 8. Enregistre.
 
+<Frame caption="(1) Coche les placements spécifiques, (2) décoche Audience Network, (3) enregistre. Illustration simplifiée.">
+  <img src="/images/tracking/audience-network-compte.webp" alt="Contrôles de placement du compte, case Audience Network décochée" />
+</Frame>
+
 <Warning>
   Meta peut mettre jusqu'à 48 heures à appliquer ce réglage. Les noms des menus changent parfois selon la langue de ton interface et les mises à jour de Meta : cherche « placement » dans les paramètres du compte si tu ne trouves pas l'entrée.
 </Warning>
@@ -56,6 +68,10 @@ Utile si tu ne peux pas toucher aux paramètres du compte. Moins sûre : Meta pe
 3. Décoche **Audience Network**.
 4. Décoche aussi **Autoriser une dépense limitée sur les placements exclus** (en anglais : Allow limited spending to excluded placements). Sans cela, Meta peut y dépenser jusqu'à 5 % du budget.
 5. Publie les modifications.
+
+<Frame caption="(1) Choisis Placements manuels, (2) décoche Audience Network, (3) décoche la dépense limitée. Illustration simplifiée.">
+  <img src="/images/tracking/audience-network-ensemble.webp" alt="Placements manuels d'un ensemble de publicités, Audience Network et dépense limitée décochés" />
+</Frame>
 
 Sur certains comptes, Meta ne propose plus le choix manuel des placements pour les campagnes Ventes. Dans ce cas, passe par la méthode 1.
 
@@ -71,6 +87,10 @@ Les campagnes Advantage+ choisissent les placements toutes seules. Si tu ne peux
 6. Enregistre le jeu de règles.
 7. Ouvre ta campagne Advantage+, et dans l'ensemble de publicités, active ce jeu de règles dans la section **Règles de valeur**.
 8. Publie les modifications.
+
+<Frame caption="(1) Audience Network, (2) diminuer de 90 %, (3) enregistre. Illustration simplifiée.">
+  <img src="/images/tracking/audience-network-regle-de-valeur.webp" alt="Règle de valeur : placement Audience Network diminué de 90 %" />
+</Frame>
 
 Meta prévient que le coût moyen par résultat peut augmenter. C'est normal : tu payes un peu plus cher des commandes qui, elles, sont livrées.
 
